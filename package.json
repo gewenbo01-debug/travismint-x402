@@ -1,0 +1,25 @@
+{
+  "name": "travismint-x402",
+  "version": "1.0.0",
+  "description": "Zero-dependency Travis CI shutdown migration auditor (.travis.yml -> hardened GitHub Actions), encrypted secure: env trap detector, and CI runner TCO gate via CLI, Streamable HTTP MCP & Base USDC x402.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "travismint-x402": "bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "travis-ci",
+    "github-actions",
+    "ci-migration",
+    "supply-chain-security",
+    "sha-pinning",
+    "x402",
+    "mcp",
+    "base-usdc"
+  ],
+  "license": "MIT"
+}

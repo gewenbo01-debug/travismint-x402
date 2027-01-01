@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/travismint-x402",
+  "description": "Audit .travis.yml secret traps, transpile to SHA-pinned GitHub Actions CI & compute CI runner TCO via MCP.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/travismint-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://travismint.psyverse.fun/mcp"
+    }
+  ]
+}
