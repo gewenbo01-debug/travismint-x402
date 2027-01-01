@@ -1,5 +1,7 @@
 # TravisMint x402 · Travis CI Shutdown Migration & Hardened CI Gate
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-travismint-x402-c1dc1348/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-travismint-x402-c1dc1348)
+
 > Deterministic `.travis.yml` risk auditor (`TRV-01..TRV-10`), SHA-pinned GitHub Actions transpiler, and CI runner TCO gate — available as a zero-network CLI, local `stdio` MCP, Streamable HTTP `/mcp`, `$0.01` Base USDC x402 API, and `$19` MIT Migration Kit.
 
 ## Links
