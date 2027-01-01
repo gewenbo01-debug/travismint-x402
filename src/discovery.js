@@ -165,8 +165,16 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
             pricing: { currency: "USDC", network: "eip155:8453", amount: "0.01" },
           },
           requestBody: {
+            required: true,
             content: {
               "application/json": {
+                schema: {
+                  type: "object",
+                  properties: {
+                    configText: { type: "string" },
+                    filename: { type: "string" },
+                  },
+                },
                 example: { configText: SAMPLE_LEGACY_TRAVIS, filename: ".travis.yml" },
               },
             },
@@ -185,8 +193,16 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
             pricing: { currency: "USDC", network: "eip155:8453", amount: "0.01" },
           },
           requestBody: {
+            required: true,
             content: {
               "application/json": {
+                schema: {
+                  type: "object",
+                  properties: {
+                    configText: { type: "string" },
+                    workflowName: { type: "string" },
+                  },
+                },
                 example: { configText: SAMPLE_LEGACY_TRAVIS, workflowName: "CI" },
               },
             },
@@ -205,8 +221,17 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
             pricing: { currency: "USDC", network: "eip155:8453", amount: "0.01" },
           },
           requestBody: {
+            required: true,
             content: {
               "application/json": {
+                schema: {
+                  type: "object",
+                  properties: {
+                    travisMonthlyUsd: { type: "number" },
+                    privateMonthlyMinutes: { type: "number" },
+                    repoVisibility: { type: "string" },
+                  },
+                },
                 example: { travisMonthlyUsd: 249, privateMonthlyMinutes: 2500, repoVisibility: "private" },
               },
             },
@@ -220,6 +245,7 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
       "/api/travis/fixtures": {
         get: {
           summary: "Calibrated Travis CI migration fixtures & benchmarks",
+          parameters: [{ name: "scenario", in: "query", required: false, schema: { type: "string" } }],
           "x-payment-info": {
             protocols: ["x402"],
             pricing: { currency: "USDC", network: "eip155:8453", amount: "0.01" },
